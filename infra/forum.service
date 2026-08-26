@@ -1,0 +1,22 @@
+[Unit]
+Description=Smart College Guide forum API
+After=network.target
+
+[Service]
+Type=simple
+User=admin
+WorkingDirectory=/home/admin/smart-college-guide
+Environment=NODE_ENV=production
+Environment=FORUM_PORT=3100
+Environment=FORUM_DB=/home/admin/smart-college-guide-data/forum.sqlite
+Environment=FORUM_RETENTION_DAYS=90
+Environment=FORUM_MAX_POSTS=10000
+EnvironmentFile=-/home/admin/smart-college-guide-data/forum.env
+ExecStart=/usr/bin/node /home/admin/smart-college-guide/server/forum-server.mjs
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Nuxt generated files
+.nuxt/
+.output/
+.data/
+.data-stale/
+data/
+*.sqlite
+*.sqlite-*
+.nuxt-test/
+dist/
+
+# Local runtime and debugging artifacts
+*.log
+*.pid
+.nuxt-*.html
+--host/
+.codex-tools/
+app/public/file-viewer/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+public/materials/files/

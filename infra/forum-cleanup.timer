@@ -1,0 +1,9 @@
+[Unit]
+Description=Daily forum cleanup timer
+
+[Timer]
+OnCalendar=*-*-* 04:15:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,11 @@
+[Unit]
+Description=Clean expired Smart College Guide forum posts
+
+[Service]
+Type=oneshot
+User=admin
+WorkingDirectory=/home/admin/smart-college-guide
+Environment=FORUM_DB=/home/admin/smart-college-guide-data/forum.sqlite
+Environment=FORUM_RETENTION_DAYS=90
+Environment=FORUM_MAX_POSTS=10000
+ExecStart=/usr/bin/node /home/admin/smart-college-guide/scripts/cleanup-forum.mjs

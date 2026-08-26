@@ -1,0 +1,44 @@
+{
+  "name": "smart-college-guide",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "lint": "eslint .",
+    "typecheck": "nuxt typecheck",
+    "sync:materials": "node scripts/sync-course-materials.mjs",
+    "sync:materials:dry": "node scripts/sync-course-materials.mjs --dry-run",
+    "sync:materials:force": "node scripts/sync-course-materials.mjs --force",
+    "normalize:reference": "node scripts/normalize-reference-markdown.mjs",
+    "validate": "node scripts/normalize-reference-markdown.mjs --check && node scripts/validate-content.mjs"
+    ,"forum:start": "node server/forum-server.mjs"
+    ,"forum:cleanup": "node scripts/cleanup-forum.mjs"
+  },
+  "dependencies": {
+    "@file-viewer/preset-office": "2.2.6",
+    "@file-viewer/vue3": "2.2.6",
+    "@iconify-json/lucide": "^1.2.85",
+    "@lucide/vue": "^1.31.0",
+    "@nuxt/content": "^3.0.0",
+    "@nuxt/ui": "^4.0.0",
+    "better-sqlite3": "^12.0.0",
+    "gray-matter": "^4.0.3",
+    "js-yaml": "^4.1.0",
+    "nuxt": "^4.0.0",
+    "vue": "^3.5.0"
+  },
+  "devDependencies": {
+    "@file-viewer/vite-plugin": "2.2.6",
+    "@nuxt/eslint": "^1.0.0",
+    "@types/js-yaml": "^4.0.9",
+    "eslint": "^9.0.0",
+    "prettier": "^3.4.0",
+    "tailwindcss": "^4.3.3",
+    "typescript": "^5.7.0",
+    "vue-tsc": "^3.3.9"
+  },
+  "packageManager": "pnpm@10.34.5"
+}
